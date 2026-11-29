@@ -1,15 +1,5 @@
 {
-  "official": {
-    "WFIRE": {
-      "name": "Fire Danger Warning",
-      "code": "WFIRER",
-      "type": "Red",
-      "actionCode": "CANCEL",
-      "issueTime": "2026-11-28T06:00:00+08:00",
-      "updateTime": "2026-11-29T23:30:00+08:00",
-      "tc_name": "火災危險警告"
-    }
-  },
+  "official": {},
   "custom": {
     "Red Rainstorm Watch": {
       "type": "Red Rainstorm Watch",
@@ -25,30 +15,34 @@
   "mesoscale": {
     "20261130-01": {
       "id": "20261130-01",
-      "issueTime": "2026-11-30T00:25:33.516718+08:00",
+      "issueTime": "2026-11-30T00:30:42.988632+08:00",
       "coords": [
         [
-          22.2002,
-          114.1694
+          21.9219,
+          114.9165
         ],
         [
-          22.205199999999998,
-          114.17439999999999
+          21.9219,
+          114.9384
         ],
         [
-          22.205199999999998,
-          114.1644
+          21.902,
+          114.9384
+        ],
+        [
+          21.902,
+          114.9165
         ]
       ],
-      "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 42 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
+      "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 20 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
       "center": [
-        22.2002,
-        114.1694
+        21.912,
+        114.9275
       ],
       "movement": "N/A",
-      "size": "0 km",
-      "intensity": "42mm/h",
-      "severity": "S3"
+      "size": "3 km",
+      "intensity": "20mm/h",
+      "severity": "S1"
     }
   }
 }
