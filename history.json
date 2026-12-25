@@ -1999,6 +1999,15 @@
       "issue_time": "2026-12-25T11:45:00+08:00",
       "expire_time": null,
       "status": "active"
+    },
+    {
+      "id": "OFF-WCOLD-1798187131",
+      "code": "WCOLD",
+      "zh_name": "寒冷天氣警告",
+      "en_name": "Cold Weather Warning",
+      "issue_time": "2026-12-25T16:20:00+08:00",
+      "expire_time": null,
+      "status": "active"
     }
   ],
   "custom_warnings": [
@@ -2081,70 +2090,36 @@
   "mesoscale_discussions": [
     {
       "id": "20261225-01",
-      "issue_time": "2026-12-25T16:20:33.040691+08:00",
+      "issue_time": "2026-12-25T16:25:31.333831+08:00",
       "status": "active",
       "updates": [
         {
-          "time": "2026-12-25T16:20:33.040691+08:00",
+          "time": "2026-12-25T16:25:31.333831+08:00",
           "coords": [
             [
-              25.4597,
-              118.542
+              25.9764,
+              108.7422
             ],
             [
-              25.4994,
-              118.5859
+              25.9764,
+              108.7861
             ],
             [
-              25.4796,
-              118.6079
+              25.9566,
+              108.7861
             ],
             [
-              25.3603,
-              118.6079
-            ],
-            [
-              25.3603,
-              118.5859
-            ],
-            [
-              25.4001,
-              118.542
-            ]
-          ],
-          "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 42 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
-          "center": [
-            25.4262,
-            118.5767
-          ],
-          "movement": "N/A",
-          "size": "6 km",
-          "intensity": "42mm/h",
-          "severity": "S3"
-        },
-        {
-          "time": "2026-12-25T16:20:33.040691+08:00",
-          "coords": [
-            [
-              25.4199,
-              118.476
-            ],
-            [
-              25.4398,
-              118.498
-            ],
-            [
-              25.4199,
-              118.498
+              25.9566,
+              108.7422
             ]
           ],
           "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 20 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
           "center": [
-            25.4266,
-            118.4907
+            25.9665,
+            108.7641
           ],
           "movement": "N/A",
-          "size": "2 km",
+          "size": "3 km",
           "intensity": "20mm/h",
           "severity": "S1"
         }
@@ -2152,67 +2127,22 @@
     },
     {
       "id": "20261225-02",
-      "issue_time": "2026-12-25T16:20:33.040691+08:00",
+      "issue_time": "2026-12-25T16:25:31.333831+08:00",
       "status": "active",
       "updates": [
         {
-          "time": "2026-12-25T16:20:33.040691+08:00",
-          "coords": [
-            [
-              25.5591,
-              118.4101
-            ],
-            [
-              25.5591,
-              118.476
-            ],
-            [
-              25.5392,
-              118.498
-            ],
-            [
-              25.4994,
-              118.4541
-            ],
-            [
-              25.4994,
-              118.4321
-            ],
-            [
-              25.5193,
-              118.4101
-            ]
-          ],
-          "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 42 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
-          "center": [
-            25.5309,
-            118.4449
-          ],
-          "movement": "N/A",
-          "size": "5 km",
-          "intensity": "42mm/h",
-          "severity": "S3"
-        }
-      ]
-    },
-    {
-      "id": "20261225-03",
-      "issue_time": "2026-12-25T16:20:33.040691+08:00",
-      "status": "active",
-      "updates": [
-        {
-          "time": "2026-12-25T16:20:33.040691+08:00",
+          "time": "2026-12-25T16:25:31.333831+08:00",
           "coords": [
             [
               18.3841,
-              109.3574
-            ],
-            [
-              18.404,
               109.3794
             ],
             [
               18.3841,
+              109.4013
+            ],
+            [
+              18.3642,
               109.4013
             ],
             [
@@ -2222,8 +2152,8 @@
           ],
           "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 42 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
           "center": [
-            18.3841,
-            109.3794
+            18.3742,
+            109.3903
           ],
           "movement": "N/A",
           "size": "3 km",
