@@ -1,5 +1,13 @@
 {
   "official": {
+    "WFROST": {
+      "name": "Frost Warning",
+      "code": "WFROST",
+      "actionCode": "ISSUE",
+      "issueTime": "2026-12-26T16:30:00+08:00",
+      "updateTime": "2026-12-26T16:30:00+08:00",
+      "tc_name": "霜凍警告"
+    },
     "WCOLD": {
       "name": "Cold Weather Warning",
       "code": "WCOLD",
@@ -41,71 +49,79 @@
   "mesoscale": {
     "20261226-01": {
       "id": "20261226-01",
-      "issueTime": "2026-12-26T16:25:38.971187+08:00",
+      "issueTime": "2026-12-26T16:30:39.047016+08:00",
       "coords": [
         [
-          25.6982,
+          25.2013,
+          118.1245
+        ],
+        [
+          25.2212,
           118.1684
         ],
         [
-          25.6584,
-          118.2124
-        ],
-        [
-          25.6386,
-          118.2124
-        ],
-        [
-          25.6386,
+          25.2013,
           118.1904
         ],
         [
-          25.6783,
-          118.1684
+          25.1616,
+          118.2124
+        ],
+        [
+          25.1417,
+          118.2124
+        ],
+        [
+          25.1616,
+          118.1245
         ]
       ],
-      "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 20 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
+      "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 42 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
       "center": [
-        25.6641,
-        118.1904
+        25.1801,
+        118.1655
       ],
       "movement": "N/A",
-      "size": "3 km",
-      "intensity": "20mm/h",
-      "severity": "S1"
+      "size": "5 km",
+      "intensity": "42mm/h",
+      "severity": "S3"
     },
     "20261226-02": {
       "id": "20261226-02",
-      "issueTime": "2026-12-26T16:25:38.971187+08:00",
+      "issueTime": "2026-12-26T16:30:39.047016+08:00",
       "coords": [
         [
           25.4796,
-          118.542
+          118.4541
         ],
         [
           25.4796,
-          118.5639
+          118.476
         ],
         [
           25.4398,
-          118.5859
+          118.542
         ],
         [
           25.4199,
-          118.5859
+          118.5639
         ],
         [
-          25.4597,
-          118.542
+          25.4001,
+          118.5639
+        ],
+        [
+          25.4001,
+          118.476
         ]
       ],
       "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 20 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
       "center": [
-        25.454,
-        118.5639
+        25.4305,
+        118.5112
       ],
       "movement": "N/A",
-      "size": "3 km",
+      "size": "5 km",
       "intensity": "20mm/h",
       "severity": "S1"
     }
