@@ -3,9 +3,9 @@
     "WMSGNL": {
       "name": "Strong Monsoon Signal",
       "code": "WMSGNL",
-      "actionCode": "ISSUE",
+      "actionCode": "CANCEL",
       "issueTime": "2027-01-01T03:45:00+08:00",
-      "updateTime": "2027-01-01T03:45:00+08:00",
+      "updateTime": "2027-01-01T10:45:00+08:00",
       "tc_name": "強烈季候風信號"
     },
     "WFIRE": {
@@ -33,7 +33,7 @@
   "mesoscale": {
     "20270101-01": {
       "id": "20270101-01",
-      "issueTime": "2027-01-01T10:45:30.728253+08:00",
+      "issueTime": "2027-01-01T10:50:31.072324+08:00",
       "coords": [
         [
           20.5903,
@@ -42,6 +42,10 @@
         [
           20.5903,
           110.7417
+        ],
+        [
+          20.5704,
+          110.7636
         ],
         [
           20.5505,
@@ -52,14 +56,14 @@
           110.7417
         ],
         [
-          20.5505,
+          20.5704,
           110.7197
         ]
       ],
       "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 42 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
       "center": [
-        20.5629,
-        110.7362
+        20.5654,
+        110.7417
       ],
       "movement": "N/A",
       "size": "4 km",
@@ -68,42 +72,42 @@
     },
     "20270101-02": {
       "id": "20270101-02",
-      "issueTime": "2027-01-01T10:45:30.728253+08:00",
+      "issueTime": "2027-01-01T10:50:31.072324+08:00",
       "coords": [
         [
-          26.9304,
-          119.2451
+          25.5392,
+          110.3681
         ],
         [
-          26.9503,
-          119.2671
+          25.5591,
+          110.3901
         ],
         [
-          26.9503,
-          119.289
+          25.5591,
+          110.4121
         ],
         [
-          26.9304,
-          119.289
+          25.5193,
+          110.4121
         ],
         [
-          26.9106,
-          119.2451
+          25.5193,
+          110.3681
         ]
       ],
       "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 42 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
       "center": [
-        26.9338,
-        119.2671
+        25.5367,
+        110.3928
       ],
       "movement": "N/A",
-      "size": "3 km",
+      "size": "4 km",
       "intensity": "42mm/h",
       "severity": "S3"
     },
     "20270101-03": {
       "id": "20270101-03",
-      "issueTime": "2027-01-01T10:45:30.728253+08:00",
+      "issueTime": "2027-01-01T10:50:31.072324+08:00",
       "coords": [
         [
           19.199,
@@ -127,33 +131,6 @@
       "size": "2 km",
       "intensity": "42mm/h",
       "severity": "S3"
-    },
-    "20270101-04": {
-      "id": "20270101-04",
-      "issueTime": "2027-01-01T10:45:30.728253+08:00",
-      "coords": [
-        [
-          21.7629,
-          109.8628
-        ],
-        [
-          21.7629,
-          109.8847
-        ],
-        [
-          21.743,
-          109.8847
-        ]
-      ],
-      "text": "A mesoscale convective area is developing over Hong Kong with estimated rainfall intensity around 20 mm/h. The cell appears organised enough to warrant close monitoring for nearby coastal and inland impacts.",
-      "center": [
-        21.7563,
-        109.8774
-      ],
-      "movement": "N/A",
-      "size": "2 km",
-      "intensity": "20mm/h",
-      "severity": "S1"
     }
   }
 }
